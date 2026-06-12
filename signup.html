@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        form {
+    width: 400px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    font-family: Arial, sans-serif;
+}
+
+legend {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #444;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="password"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+input[type="radio"] {
+    margin-left: 10px;
+    margin-right: 5px;
+}
+
+input[type="file"] {
+    margin-top: 10px;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+input[type="submit"]:hover {
+    background: #0056b3;
+}
+
+br {
+    display: none;
+}
+    </style>
+</head>
+<body>
+
+    <form action="">
+    <legend>signup</legend>
+    <label for="">full name</label>
+    <input type="text" name="full name" required>
+    <br><br>
+    <label for="">email</label>
+    <input type="email" name="email"required>
+    <br><br>
+    <label for="">contact number</label>
+    <input type="number" name="number"required>
+    <br><br>
+    <label for="">Re-Enter-password</label>
+    <input type="password">
+    <br><br>
+    <label for="">Gender</label>
+    <input type="radio" value="M" name="gender">
+    <label for="">male</label>
+    <input type="radio" value="F" name="gender">
+    <label for="">female</label>
+    <br><br>
+    <label for="">DOB</label>
+    <input type="date">
+    <br><br>
+    <select>
+         <option value="">Java</option>
+        <option value="">C++</option>
+        <option value="">Python</option>
+        <option value="">Ruby</option>
+    </select>
+    <br><br>
+    <input type="file">
+    <input type="submit">
+</form>
+
+    
+</body>
+</html>
